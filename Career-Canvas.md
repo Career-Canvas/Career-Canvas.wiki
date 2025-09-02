@@ -29,7 +29,7 @@ Getting Started
 To get the project running locally, follow these steps:
 
 Clone the repository:
-git clone [[your-repo-link]](https://github.com/Career-Canvas/Career-Canvas)
+git clone https://github.com/Career-Canvas/Career-Canvas
 
 Navigate to the project directory:
 cd career-canvas
@@ -41,13 +41,13 @@ Run the development server:
 npm start
 
 Team
-[Team Member 1 Name] - Role
+Kaylan Gokal - Role
 
-[Team Member 2 Name] - Role
+Muzzammil Soofie - Role
 
-[Team Member 3 Name] - Role
+Kovendan Jason Raman - Role
 
-[Team Member 4 Name] - Role
+Ahmed Nanabhay - Role
 
 Live Demo
 View the project live here: [Link to Your Live Demo]

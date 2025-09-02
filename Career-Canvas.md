@@ -29,7 +29,7 @@ Getting Started
 To get the project running locally, follow these steps:
 
 Clone the repository:
-git clone [your-repo-link]
+git clone [[your-repo-link]](https://github.com/Career-Canvas/Career-Canvas)
 
 Navigate to the project directory:
 cd career-canvas
@@ -52,4 +52,4 @@ Team
 Live Demo
 View the project live here: [Link to Your Live Demo]
 
-This project was built for the [Hackathon Name] under the theme of Social Good.
+This project was built for the AdaptIT under the theme of Social Good.

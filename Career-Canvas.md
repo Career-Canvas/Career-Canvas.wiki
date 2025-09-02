@@ -1,7 +1,7 @@
 Career Canvas
 A Guide to Your Future.
 Career Canvas is a web application designed to empower South African high school learners by providing accessible and personalized career guidance. We help students navigate the complex university application process by calculating their APS score and matching them to degrees and career paths that align with their academic and personal interests.
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 The Problem & Our Mission
 In many South African schools, access to professional career counseling is limited. This often leaves learners feeling overwhelmed and unsure about their future, leading to uninformed decisions and high dropout rates from university.
